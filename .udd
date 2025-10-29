@@ -8,5 +8,7 @@
   "supermodules": [
     "rad:z3VNuupN5TC4cWL2SrYVFqeXWk5sZ"
   ],
-  "radicleId": "rad:z3v3LKXMx3sesehXwccd3Yvx4cPqC"
+  "radicleId": "rad:z3v3LKXMx3sesehXwccd3Yvx4cPqC",
+  "githubRepoUrl": "https://github.com/ProjectLiminality/Paradox",
+  "githubPagesUrl": "https://ProjectLiminality.github.io/Paradox"
 }
